@@ -1,0 +1,77 @@
+<html>
+<body>
+<img src="C:\Users\suren\Downloads\green.jpg" alt="not found">
+<div class="form-container">
+<h2 style="color:pink">Register</h2>
+<form onsubmit="return validationform()">
+<br><br><input type="text" id="name" placeholder="FullName">
+<div id="nameError" class="error"></div>
+<br><br><input type="email" id="email" placeholder="Email">
+<div id="emailError" class="error"><div>
+<br><br><input type="password" id="password" placeholder="Password">
+<div id="passwordError" class="error"></div>
+<br><br><input type="password" id="confirmPassword"
+placeholder="ConfirmPassword">
+<div id="confirmPassWordError" class="error"></div>
+<br><br><button type="submit">Register</button>
+</form>
+</div>
+<script>
+function validateForm() {
+let is valid = true;
+document.querySelectorAll(".error").forEach(e=>e.innerText="");
+let name=document.getElementById("name Error").innerText="Name is required";
+isValid = false;
+}
+let email = document.getElementById("Email").value.trim()"
+let email pattern = /^[^]+@[^].+\.[a-z] {2,3}$/;
+if(!email.math (email pattern)) {
+document.get Element By Id("email Error").inner Text = "Enter avalid email";
+is Valid = false;
+}
+let password = document.ger Element By Id("Password").value;
+if(password.length<6) {
+document.get Element By Id("password Error").innerText="password must be atleast 6 characters";
+isValid = false;
+}
+let confirm password = document.get Element By Id("confirm password").value;
+if(confirm password ! == password || confirm password ===") {
+document.det Element By Id("Confirm Password Error")innerText = "Password do not match";
+isValid = false;
+}
+let confirm password = document.get Element By Id("Confirm Password").value;
+if(confirm password ! == password || confirm password ===") {
+document.get Element By Id("Confirm Password Error").innerText = "passwords do not match";
+isValid = false;
+}
+let phone = document.get Element By Id("phone").value.trim();
+let phone pattern = /^[0.9] {10}$/;
+if(!phone.math(phone patteren)) {
+document.get Element By Id("phone Error").innerText = "Enter 10 digits phone number";
+isValid = false;
+}
+if(is valid) {
+alert("Registration successful");
+}
+return is valid;
+}
+</script>
+<style>
+img {
+width:1500px;
+height:900px;
+}
+.form-container
+{
+width:290px;
+height:400px;
+background-color:green;
+opacity:0.9;
+margin-left:600px;
+margin-top:-800;
+margin-bottom:400px;
+text-align:center;
+}
+</style>
+</body>
+</html> 
